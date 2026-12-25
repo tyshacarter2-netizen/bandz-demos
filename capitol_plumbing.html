@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capitol Emergency Plumbing — Washington, DC Demo</title>
+  <style>
+    body { margin: 0; padding: 24px; background: #0b0f17; color: #fff; font-family: "Segoe UI", sans-serif; }
+    main { max-width: 620px; margin: 40px auto; }
+    .badge { color: #93c5fd; font-weight: 700; }
+    form { display: grid; gap: 12px; margin-top: 24px; padding: 20px; background: #161e2e; border-radius: 12px; }
+    input, textarea, button { box-sizing: border-box; width: 100%; padding: 12px; border-radius: 6px; }
+    input, textarea { border: 1px solid #4b5563; background: #0b0f17; color: #fff; }
+    button { border: 0; background: #2563eb; color: #fff; font-weight: 700; cursor: pointer; }
+    .note { color: #9ca3af; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">EMERGENCY PLUMBING • WASHINGTON, DC</div>
+    <h1>Capitol Emergency Plumbing</h1>
+    <p>Request service for urgent plumbing issues throughout Washington, DC.</p>
+    <form onsubmit="event.preventDefault(); alert('Demo preview only; this form is not connected to dispatch.');">
+      <input type="text" placeholder="Your name" aria-label="Your name" required>
+      <input type="tel" placeholder="Your mobile number" aria-label="Your mobile number" required>
+      <input type="text" placeholder="Neighborhood or ZIP code" aria-label="Neighborhood or ZIP code" required>
+      <textarea rows="3" placeholder="Describe the plumbing issue" aria-label="Plumbing issue" required></textarea>
+      <button type="submit">Request a Quote</button>
+    </form>
+    <p class="note">Demo preview only. Form submissions are not sent.</p>
+  </main>
+</body>
+</html>
