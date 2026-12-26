@@ -66,3 +66,4 @@
 {"timestamp": "2026-12-25T06:53:20.907342", "query": "emergency plumber Arlington VA", "demo_file": "demo_arlington_va_emergency_plumber_065320.html", "status": "dispatched_to_day_shift", "dispatched_at": "2026-12-25T09:50:27.594104"}
 {"timestamp": "2026-12-25T20:27:03.256556", "query": "24 hour locksmith Silver Spring MD", "demo_file": "demo_silver_spring_md_24_hour_locksmith_202703.html", "status": "prepped_with_demo"}
 {"timestamp": "2026-12-25T20:42:03.271657", "query": "HVAC repair Bethesda MD", "demo_file": "demo_bethesda_md_hvac_repair_204203.html", "status": "prepped_with_demo"}
+{"timestamp": "2026-12-25T20:57:03.342347", "query": "24 hour locksmith Alexandria VA", "demo_file": "demo_alexandria_va_24_hour_locksmith_205703.html", "status": "prepped_with_demo"}
